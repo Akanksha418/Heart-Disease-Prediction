@@ -94,4 +94,4 @@ Improve accuracy with hyperparameter tuning
 Author
 Akanksha Chougule
 MCA (Data Science & Machine Learning)
-Python | Machine Learning | Data Analytics
+Python | Machine Learning | Data Science 
